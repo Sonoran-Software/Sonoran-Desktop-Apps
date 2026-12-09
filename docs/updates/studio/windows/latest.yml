@@ -1,8 +1,8 @@
-version: 0.1.112
+version: 0.1.113
 files:
-  - url: https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/studio-v0.1.112/Sonoran-Studio-Windows.exe
-    sha512: /sfSHF3Fy/sskBYz+ZMXnEtIWDZpCEp14UhgTYvx5kNgnBLdc7qxB6MA+z32i0tQYIEJ1kxP5RGLFX3xGY6c0g==
-    size: 98632872
-path: https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/studio-v0.1.112/Sonoran-Studio-Windows.exe
-sha512: /sfSHF3Fy/sskBYz+ZMXnEtIWDZpCEp14UhgTYvx5kNgnBLdc7qxB6MA+z32i0tQYIEJ1kxP5RGLFX3xGY6c0g==
-releaseDate: '2026-11-19T12:40:18.617Z'
+  - url: https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/studio-v0.1.113/Sonoran-Studio-Windows.exe
+    sha512: ItRNKona7rOfhdaOowY6DJrYx+v6qwNmcXnvwPdXVFZhkz1MZiJKJRzUfKCEgiif2HpgvobhNDy2wMCCTIZ6JQ==
+    size: 98633120
+path: https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/studio-v0.1.113/Sonoran-Studio-Windows.exe
+sha512: ItRNKona7rOfhdaOowY6DJrYx+v6qwNmcXnvwPdXVFZhkz1MZiJKJRzUfKCEgiif2HpgvobhNDy2wMCCTIZ6JQ==
+releaseDate: '2026-12-09T17:41:48.191Z'
