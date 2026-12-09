@@ -67,10 +67,10 @@
       "metadataSha256": "729fc66edb27873efed407d922fd71b905b9c2a4cddfff57f9b6e013279d4e2d"
     },
     "macos": {
-      "version": "0.1.112",
-      "url": "https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/studio-v0.1.112/Sonoran-Studio-macOS.dmg",
+      "version": "0.1.113",
+      "url": "https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/studio-v0.1.113/Sonoran-Studio-macOS.dmg",
       "central": true,
-      "metadataSha256": "238f6896a632bdf84581adc6c38405da46e0fd610b0c9ceb3b88b9d3da5f81d9"
+      "metadataSha256": "89290396494dad5f10ee0af3e07b85f271c1f98fe09b430abbfaab85197e97fc"
     },
     "linux": {
       "version": "0.1.113",

@@ -1,11 +1,11 @@
-version: 0.1.112
+version: 0.1.113
 files:
-  - url: https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/studio-v0.1.112/Sonoran-Studio-macOS.zip
-    sha512: GLocxSQmqz0llFYl7aJvM8ictRv0JfjPBcPui1hIlZ3G2OsujfuN4Y4sfRXHakmVJ8/IY6mfrzOtNJAA3hgNDA==
-    size: 217555116
-  - url: https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/studio-v0.1.112/Sonoran-Studio-macOS.dmg
-    sha512: lgxvgdPT9Xq0Ap8XT7djRGU0RRTSEsduQzeOBkxAYRfaX1u/diLO1fnkJR3SB4nfnXuFmt0UmmUJLDPBPwoFHg==
-    size: 218515357
-path: https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/studio-v0.1.112/Sonoran-Studio-macOS.zip
-sha512: GLocxSQmqz0llFYl7aJvM8ictRv0JfjPBcPui1hIlZ3G2OsujfuN4Y4sfRXHakmVJ8/IY6mfrzOtNJAA3hgNDA==
-releaseDate: '2026-11-19T12:56:53.422Z'
+  - url: https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/studio-v0.1.113/Sonoran-Studio-macOS.zip
+    sha512: 7Y9MzXq+7cnWbY0Danmw5VEl0rANT+Pj0toO/IzGPOjWjECa31Vs0jL+5Csi1J7iJlp6mOtq2IpYKw2MOYNJFQ==
+    size: 217554224
+  - url: https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/studio-v0.1.113/Sonoran-Studio-macOS.dmg
+    sha512: t5Qpo0CjWBKSSwiWyyCoK0xsMNU8Mx1EUGN3aAhTkTAcBJm3xv9m9mMLX8oSdRMESx5JeE1b33KCMxIASXG9PA==
+    size: 218508843
+path: https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/studio-v0.1.113/Sonoran-Studio-macOS.zip
+sha512: 7Y9MzXq+7cnWbY0Danmw5VEl0rANT+Pj0toO/IzGPOjWjECa31Vs0jL+5Csi1J7iJlp6mOtq2IpYKw2MOYNJFQ==
+releaseDate: '2026-12-09T18:43:44.934Z'
