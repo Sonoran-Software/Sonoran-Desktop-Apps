@@ -1,9 +1,9 @@
-version: 0.1.112
+version: 0.1.113
 files:
-  - url: https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/studio-v0.1.112/Sonoran-Studio-0.1.112-x86_64.AppImage
-    sha512: KBjKKjfRktzgoEE6YwTgNMMIv9L8xvGE62A2nZazeudYWwcAx0jOC5dUnxdqDvm2rHJdfyStD9s+YQiozTtU2g==
-    size: 125928163
-    blockMapSize: 131831
-path: https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/studio-v0.1.112/Sonoran-Studio-0.1.112-x86_64.AppImage
-sha512: KBjKKjfRktzgoEE6YwTgNMMIv9L8xvGE62A2nZazeudYWwcAx0jOC5dUnxdqDvm2rHJdfyStD9s+YQiozTtU2g==
-releaseDate: '2026-11-19T12:23:21.629Z'
+  - url: https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/studio-v0.1.113/Sonoran-Studio-0.1.113-x86_64.AppImage
+    sha512: 1FpHASYwLY57adn31rWSdeT43VaKTlG5bTvcMgSHhgBHrhLbyR+DSb+f2kFd64amVpmgt/e2LEjQtE+QyK1ruA==
+    size: 125928136
+    blockMapSize: 131804
+path: https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/studio-v0.1.113/Sonoran-Studio-0.1.113-x86_64.AppImage
+sha512: 1FpHASYwLY57adn31rWSdeT43VaKTlG5bTvcMgSHhgBHrhLbyR+DSb+f2kFd64amVpmgt/e2LEjQtE+QyK1ruA==
+releaseDate: '2026-12-09T17:33:41.841Z'
