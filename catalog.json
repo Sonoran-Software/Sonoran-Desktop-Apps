@@ -27,10 +27,10 @@
       "metadataSha256": "59492484007e1236f4e38b488017c5567098dac763de8bf4e12e2585dda882c3"
     },
     "macos": {
-      "version": "1.5.25",
-      "url": "https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/cms-v1.5.25/Sonoran.CMS-universal.dmg",
+      "version": "1.5.26",
+      "url": "https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/cms-v1.5.26/Sonoran.CMS-universal.dmg",
       "central": true,
-      "metadataSha256": "e13e4c9a22e2e615ec7e8af05ea70fd9c94cbdec251628da2b9aa95b3b59e92b"
+      "metadataSha256": "824ba553d8815c8bbcdb2b6416bafdafe6cc1ce78a08df56fb6416a20135d579"
     },
     "linux": {
       "version": "1.5.25",
