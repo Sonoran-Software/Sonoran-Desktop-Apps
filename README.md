@@ -12,7 +12,7 @@ Download the latest desktop apps from Sonoran Software.
 
 - [Windows](https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/cms-v2.0.0/Sonoran.CMS.exe) — 2.0.0
 - [macOS](https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/cms-v2.0.0/Sonoran.CMS-universal.dmg) — 2.0.0
-- [Linux (AppImage, x64)](https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/cms-v1.5.26/Sonoran.CMS-1.5.26-x86_64.AppImage) — 1.5.26
+- [Linux (AppImage, x64)](https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/cms-v2.0.0/Sonoran.CMS-2.0.0-x86_64.AppImage) — 2.0.0
 
 ## Sonoran Radio
 
