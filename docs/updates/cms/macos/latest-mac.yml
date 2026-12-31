@@ -1,17 +1,17 @@
-version: 1.5.26
+version: 2.0.0
 files:
-  - url: https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/cms-v1.5.26/Sonoran.CMS-arm64.zip
-    sha512: em/FW39KLlp3WuUl4YO6zPpBrHq7uupEefAajLW+sBV5IWDl5Zz0kRNza/Y98ClxJTRDI/dBvCvGT9ZTXtUrIA==
-    size: 218608480
-  - url: https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/cms-v1.5.26/Sonoran.CMS-universal.zip
-    sha512: RD09WBBIlZ7OxLVGJfGPww9pHKNuz4aP+AJnHWNsUcc5hYU38kzv2RdWy8aKN2TMQDjECmGcyzI7X9ym6EpGDA==
-    size: 299012278
-  - url: https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/cms-v1.5.26/Sonoran.CMS-arm64.dmg
-    sha512: TVpokWlikb9iiDpgLIQdni2a8S9FrmEhBPto4j4d2VfuHLksgYI4n6syXOF6/yAGtnJ6wa5Ynzj/2JnbeQm8TA==
-    size: 226431219
-  - url: https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/cms-v1.5.26/Sonoran.CMS-universal.dmg
-    sha512: kCIaUbN7GAjJvYHvn+HOY+Lif/NyKh8ECBO4wFIxWbAHI2XIymj62a8rgQblbXPHlecUGaoPdgHPufxAPT8DjQ==
-    size: 309304312
-path: https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/cms-v1.5.26/Sonoran.CMS-arm64.zip
-sha512: em/FW39KLlp3WuUl4YO6zPpBrHq7uupEefAajLW+sBV5IWDl5Zz0kRNza/Y98ClxJTRDI/dBvCvGT9ZTXtUrIA==
-releaseDate: '2026-12-31T04:07:04.455Z'
+  - url: https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/cms-v2.0.0/Sonoran.CMS-arm64.zip
+    sha512: mSlBg3S4oBLj8V2oTFJWot0MPBpqrwJ33/DehmuDQkSuhOwdqY7NlfnWjPjzKcF/PC+D+JjZyF3aan7JaNPVrA==
+    size: 214434099
+  - url: https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/cms-v2.0.0/Sonoran.CMS-universal.zip
+    sha512: Ar4KTmRpNiDVIC69llEuh9OJO4WNOIE1om5gx7274Z3NQ1zLAkkEJIt9WTtHneopVz/ntkoC3800OxlC+za0uw==
+    size: 294834090
+  - url: https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/cms-v2.0.0/Sonoran.CMS-arm64.dmg
+    sha512: Q0uvJwVNLXRLuIe2J7BVaj7CBp4cP6oplV2O1nDSUXSn8XwA7LbiZ6Ef8GvmMSBOwBQmCww2sU+kw1EP3DjLIw==
+    size: 222242505
+  - url: https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/cms-v2.0.0/Sonoran.CMS-universal.dmg
+    sha512: Orp8Qqde+/bp9of8trl69Y5RGWqhLp2Gky62I03fzPTXC6QE0+r+6gBRsP2QIQvoknmKDp0dVZwJXcW9/7bE/w==
+    size: 305028238
+path: https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/cms-v2.0.0/Sonoran.CMS-arm64.zip
+sha512: mSlBg3S4oBLj8V2oTFJWot0MPBpqrwJ33/DehmuDQkSuhOwdqY7NlfnWjPjzKcF/PC+D+JjZyF3aan7JaNPVrA==
+releaseDate: '2026-12-31T23:19:02.643Z'
