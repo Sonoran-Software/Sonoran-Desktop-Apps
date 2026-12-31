@@ -21,10 +21,10 @@
   },
   "cms": {
     "windows": {
-      "version": "1.5.26",
-      "url": "https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/cms-v1.5.26/Sonoran.CMS.exe",
+      "version": "2.0.0",
+      "url": "https://github.com/Sonoran-Software/Sonoran-Desktop-Apps/releases/download/cms-v2.0.0/Sonoran.CMS.exe",
       "central": true,
-      "metadataSha256": "59492484007e1236f4e38b488017c5567098dac763de8bf4e12e2585dda882c3"
+      "metadataSha256": "fdb6ba92d29b09616718b9c90ee5e2152270f28bcb0bd6219370b3b377b0d2e4"
     },
     "macos": {
       "version": "1.5.26",
